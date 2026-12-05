@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>loomé — a cotton weave</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- CSS file yahan jodi gayi hai -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="page">
+  <svg class="leaf-shadow" viewBox="0 0 170 230" aria-hidden="true"><path d="M0 0Q70 70 20 220" stroke="#000" stroke-width="3" fill="none"/><ellipse cx="40" cy="30" rx="34" ry="10" transform="rotate(35 40 30)"/><ellipse cx="95" cy="35" rx="34" ry="10" transform="rotate(-25 95 35)"/><ellipse cx="45" cy="85" rx="34" ry="10" transform="rotate(20 45 85)"/><ellipse cx="100" cy="90" rx="34" ry="10" transform="rotate(-45 100 90)"/><ellipse cx="25" cy="140" rx="34" ry="10" transform="rotate(50 25 140)"/><ellipse cx="70" cy="150" rx="34" ry="10" transform="rotate(-15 70 150)"/><ellipse cx="20" cy="200" rx="34" ry="10" transform="rotate(70 20 200)"/><ellipse cx="130" cy="20" rx="34" ry="10" transform="rotate(10 130 20)"/></svg>
+
+  <header class="header">
+    <a class="logo" href="#">loomé.</a>
+    <nav class="nav"><a href="#">Home</a><a href="#" class="active">Shop</a><a href="#">Collection</a><a href="#">About</a><a href="#">Contact</a></nav>
+    <a class="cart" href="#" aria-label="Cart, 2 items"><svg class="" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14v13H5zM8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg><span>2</span></a>
+    <input type="checkbox" id="menu" class="state">
+    <label class="burger" for="menu" aria-label="Menu"><b></b><b></b></label>
+    <div class="drawer"><a href="#">Home</a><a href="#" class="active">Shop</a><a href="#">Collection</a><a href="#">About</a><a href="#">Contact</a></div>
+  </header>
+
+  <section class="intro">
+    <p class="eyebrow"><svg class="" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22V8M12 3c-4 3-4 7 0 10 4-3 4-7 0-10zM12 19C6 19 3 15 3 9c5 0 9 4 9 10zm0 0c6 0 9-4 9-10-5 0-9 4-9 10z"/></svg> NEW COLLECTION</p>
+    <h1><span>a cotton</span><span>weave</span></h1>
+    <hr>
+    <p class="lead">Crafted from 100% organic cotton with<br>a soft, breathable feel. Perfect for all<br>seasons and everyday elegance.</p>
+
+    <div class="colors">
+      <strong>colors</strong>
+      <input type="radio" name="color" id="green" class="state" checked><label for="green" class="dot green" aria-label="Green"></label>
+      <input type="radio" name="color" id="beige" class="state"><label for="beige" class="dot beige" aria-label="Beige"></label>
+      <input type="radio" name="color" id="pink" class="state"><label for="pink" class="dot pink" aria-label="Pink"></label>
+    </div>
+
+    <details class="details" open>
+      <summary>Details</summary>
+      <p>Lorem ipsum dolor sit amet, consectetur<br>adipisicing elit. Accusamus, sapiente. Ipsam<br>maiores nemo, quidem veniam et atque<br>suscipit, saepe doloribus ab molestiae<br>deserunt? Totam natus eligendi neque.</p>
+    </details>
+
+    <ul class="features">
+      <li><i><svg class="" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19C4 10 10 4 20 4c0 10-6 16-15 15zM4 20 15 9"/></svg></i>Organic<br>Cotton</li>
+      <li><i><svg class="" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4c-8 0-13 5-13 12l-3 4M7 16c8 1 13-4 13-12M8 15l7-7"/></svg></i>Soft &amp;<br>Lightweight</li>
+      <li><i><svg class="" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3v18M12 3v18M16 3v18M3 8h18M3 12h18M3 16h18"/></svg></i>Handmade<br>Weave</li>
+    </ul>
+  </section>
+
+  <p class="side-title">cotton twill scarf</p>
+
+  <section class="gallery">
+  <input class="state" type="radio" name="view" id="v1" checked>
+  <input class="state" type="radio" name="view" id="v2">
+  <input class="state" type="radio" name="view" id="v3">
+  <input class="state" type="radio" name="view" id="v4">
+
+    <div class="hero">
+      <div class="frame">
+        <img class="slide s1" src="images/model.jpg" alt="Hat aur scarf pehni model">
+        <img class="slide s2" src="images/thumb-2.jpg" alt="Scarf ka fabric">
+        <img class="slide s3" src="images/thumb-3.jpg" alt="Folded scarf">
+        <img class="slide s4" src="images/thumb-4.jpg" alt="Cotton ke phool">
+        <div class="snow"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <span class="chip price">$488</span>
+      <span class="chip rating">Rating <em><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></em></span>
+      <button class="add" type="button"><svg class="" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14v13H5zM8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg>Add to bag</button>
+    </div>
+    <div class="thumbs">
+      <label class="thumb t1" for="v1"><img src="images/thumb-1.jpg" alt="Hat aur scarf pehni model"></label>
+      <label class="thumb t2" for="v2"><img src="images/thumb-2.jpg" alt="Scarf ka fabric"></label>
+      <label class="thumb t3" for="v3"><img src="images/thumb-3.jpg" alt="Folded scarf"></label>
+      <label class="thumb t4" for="v4"><img src="images/thumb-4.jpg" alt="Cotton ke phool"></label>
+    </div>
+  </section>
+
+  <ul class="perks">
+    <li><svg class="" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 4 8 8 9 4-1 8-4 8-9V6zM8.5 12l2.5 2.5 4.5-5"/></svg><span>Secure<br>Payment</span></li>
+    <li><svg class="" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h10v11H10M16 10h3l3 4v3h-2M2 9h6M3 12h5"/><circle cx="8" cy="17" r="2"/><circle cx="18" cy="17" r="2"/></svg><span>Free Shipping<br>Over $100</span></li>
+    <li><svg class="" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11a8 8 0 0 1 14-5M18 2v4h-4M20 13a8 8 0 0 1-14 5M6 22v-4h4"/></svg><span>Easy Returns<br>30 Days</span></li>
+  </ul>
+</main>
+</body>
+</html>
